@@ -104,7 +104,7 @@ bun run seed:bff  # PocketBase must be running; refuses NODE_ENV=production
   the root `.env`** (`bun run seed:bff` reads it; `.env.example` shows a
   placeholder). The committed dataset carries no password so it stays
   credential-free for scanners. Admin app: `admin@example.com` / that password.
-  Login as any username to demo sync, group switching, invite-by-username and
+  Sign in as any username to demo sync, group switching, invite-by-username and
   notifications.
 - Runs against the dev/local DB. Prod refuses to seed (env guard). A pristine
   demo = fresh `pb_data` (delete `bff/pb_data`, `dev:bff` re-downloads/migrates,

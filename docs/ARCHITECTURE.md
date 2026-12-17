@@ -274,7 +274,7 @@ risk is **RESOLVED** in phase 5, see `pwa/docs/SYNC.md`.)
 - TanStack Start runs `beforeLoad` **server-side** during SSR, where the
   localStorage token is invisible — a guard there bounces every hard
   navigation to `/login` (stuck). Auth guards must be client-side mount
-  effects; post-login navigation must be `router.navigate` (a full reload
+  effects; post-sign-in navigation must be `router.navigate` (a full reload
   re-enters the SSR token-less redirect dance).
 - web dev binds IPv6 `[::1]` (rsbuild default) — use `localhost`, not
   `127.0.0.1`.

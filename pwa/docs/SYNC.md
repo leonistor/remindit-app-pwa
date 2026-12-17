@@ -100,7 +100,7 @@ idempotent, so self-echoes are harmless.
 
 `$user` ↔ `users` record: push username/firstName/lastName/avatar on change
 (LWW), pull on sign-in when the remote record is newer than the journal.
-`email` is auth-owned (login identity) — never synced from the profile.
+`email` is auth-owned (sign-in identity) — never synced from the profile.
 
 ## Notifications (D4 — decided 2026-09-03)
 

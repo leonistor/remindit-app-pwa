@@ -1,0 +1,93 @@
+{
+  "corpus": [
+    "**/*.md"
+  ],
+  "exclude": [
+    ".opencode/**",
+    "**/node_modules/**",
+    "**/CHANGELOG.md",
+    "AGENTS.md",
+    "vocabulary.json",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.js",
+    "**/*.mjs",
+    "**/*.cjs",
+    "**/*.json",
+    "**/*.jsonc",
+    "**/*.css",
+    "**/*.html",
+    "**/*.svg",
+    "**/*.png",
+    "**/*.jpg",
+    "**/*.jpeg",
+    "**/*.webp",
+    "**/*.ico",
+    "**/*.lock",
+    "**/*.toml",
+    "**/*.yaml",
+    "**/*.yml",
+    "**/*.sh",
+    "**/*.txt",
+    "**/*.snap",
+    "public/**",
+    ".hive/**",
+    ".zed/**"
+  ],
+  "terms": [
+    {
+      "canonical": "sign in",
+      "means": "authenticate into the app (noun: sign-in); the UI button says Sign in",
+      "retires": [
+        "login"
+      ],
+      "notes": "login stays for API and route paths (/api/auth/login, /login), the OS login session, and the historical login-link flow"
+    },
+    {
+      "canonical": "sign out",
+      "means": "end the signed-in session; the UI button says Sign out",
+      "retires": [
+        "logout"
+      ],
+      "notes": "logout stays for the /api/auth/logout path and endpoint shorthand"
+    }
+  ],
+  "allow": [
+    {
+      "phrase": "`login`",
+      "reason": "endpoint name in code formatting"
+    },
+    {
+      "phrase": "/api/auth/login",
+      "reason": "API route path"
+    },
+    {
+      "phrase": "/api/auth/logout",
+      "reason": "API route path"
+    },
+    {
+      "phrase": "/login",
+      "reason": "admin route path"
+    },
+    {
+      "phrase": "register/login",
+      "reason": "endpoint shorthand for the auth routes"
+    },
+    {
+      "phrase": "register/login/logout/me",
+      "reason": "endpoint shorthand for the auth routes"
+    },
+    {
+      "phrase": "login session",
+      "reason": "operating-system login session, not the app action"
+    },
+    {
+      "phrase": "login-link",
+      "reason": "historical Apache Answer feedback feature name in the roadmap"
+    },
+    {
+      "phrase": "`logout`",
+      "reason": "endpoint name in code formatting"
+    }
+  ]
+}

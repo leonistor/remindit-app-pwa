@@ -33,7 +33,7 @@ only data is public stats):
   pass has no token, so `/api/admin/*` calls would 401 server-side.
 - The real authorization boundary is server-side: every `/api/admin/*` route
   validates the session and requires `users.role = "admin"` (403 otherwise,
-  see `bff/src/routes/admin.ts`). The client's role check after login is
+  see `bff/src/routes/admin.ts`). The client's role check after sign-in is
   UX-only.
 - The first admin is bootstrapped by `bun run migrate:bff`: an existing
   `users` record matching `POCKETBASE_ADMIN_EMAIL` is promoted to

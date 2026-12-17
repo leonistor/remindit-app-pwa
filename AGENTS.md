@@ -124,3 +124,15 @@ New modules (`bff`, `web`, `admin` — phased rollout in [docs/ARCHITECTURE.md](
   — no per-module env files. Root delegation scripts launch env-dependent
   processes with `cd <module> && bun --env-file=../.env run <script>` (verified:
   vars propagate into children; Rsbuild inlines `PUBLIC_*` from process.env).
+
+## Vocabulary
+
+The docs terminology standard is `vocabulary.json`: the user action is **sign in** / **sign out**
+(noun **sign-in**), matching the app's buttons; *login* and *logout* are retired in prose and stay
+only in API and route paths and the OS login session. The table below is generated from the config
+by `vocab table --write AGENTS.md` and checked by `vocab table --check AGENTS.md`.
+
+| canonical | means | retires | notes |
+| --- | --- | --- | --- |
+| **sign in** | authenticate into the app (noun: sign-in); the UI button says Sign in | *login* | login stays for API and route paths (/api/auth/login, /login), the OS login session, and the historical login-link flow |
+| **sign out** | end the signed-in session; the UI button says Sign out | *logout* | logout stays for the /api/auth/logout path and endpoint shorthand |
